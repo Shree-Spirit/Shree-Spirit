@@ -1,192 +1,111 @@
-<!-- =============== HEADER =============== -->
+<!--
+  Shridhar Gurav | GitHub Profile README
+  Dynamic PR metrics are updated daily by .github/workflows/pr-metrics.yml.
+-->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=SHRIDHAR%20GURAV&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20ENGINEER%20%7C%20BACKEND%20DEVELOPER%20%7C%20OPEN%20SOURCE%20CONTRIBUTOR&descSize=13&descAlignY=55"/>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;Contributing+to+Open+Source;Developing+Scalable+Backends;Exploring+AI+%26+Cloud+Technologies;Turning+Ideas+Into+Reality"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172B4D,100:0F766E&height=190&section=header&text=SHRIDHAR%20GURAV&fontSize=46&fontColor=F8FAFC&fontAlignY=42&desc=AI%20ENGINEERING%20%E2%80%A2%20BACKEND%20SYSTEMS%20%E2%80%A2%20OPEN%20SOURCE&descSize=13&descColor=99F6E4&descAlignY=68" width="100%" alt="Shridhar Gurav profile banner"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shree-Spirit&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/Shree-Spirit?label=Followers&style=for-the-badge&color=blue"/>
-</p>
+<a href="https://github.com/Shree-Spirit">
+  <img src="https://img.shields.io/badge/GitHub-Shree--Spirit-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub profile"/>
+</a>
+<a href="https://linkedin.com/in/shridhar-gurav-a23922325/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:gshridhar517@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-BB4430?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://x.com/Shridhar_Gurav_">
+  <img src="https://img.shields.io/badge/X-Follow-111827?style=flat-square&logo=x&logoColor=white" alt="X"/>
+</a>
 
----
+<br/><br/>
 
-<!-- =============== ABOUT ME =============== -->
+**I build backend systems, explore applied AI, and contribute to open-source software.**
 
-## 👨‍💻 About Me
+*Interested in practical engineering: useful features, maintainable code, and measurable improvements.*
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
-Hey! I'm **Shridhar Gurav**, an aspiring AI Engineer and Backend Developer passionate about building technology that solves real-world problems.
-
-- 🤖 Exploring Artificial Intelligence & Machine Learning
-- ⚙️ Building scalable backend applications
-- 🌐 Contributing to Open Source Projects
-- ☁️ Learning Cloud Computing & DevOps
-- 🐍 Working with Python and Java
-- 💡 Passionate about problem-solving
-- 🚀 Always learning and building something new
-
-<br clear="right"/>
+</div>
 
 ---
 
-<!-- =============== CONNECT =============== -->
+## About
 
-## 🌐 Connect With Me
+I'm Shridhar Gurav, an AI-focused developer interested in backend engineering and open-source collaboration.
 
-<p align="center">
-  <a href="https://linkedin.com/in/shridhar-gurav-a23922325/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://x.com/Shridhar_Gurav_">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
-  <a href="mailto:gshridhar517@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Shree-Spirit">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+- Building and improving backend applications.
+- Exploring AI-powered tools and practical automation.
+- Learning cloud infrastructure and DevOps workflows.
+- Contributing fixes and features to community projects.
+- Focused on readable code, reliability, and continuous learning.
 
----
+## Open-source contribution record
 
-<!-- =============== TECH STACK =============== -->
+I want this section to reflect verifiable GitHub activity rather than decorative or guessed numbers.
 
-## 💻 Tech Stack & Tools
+<!-- PR-STATS:START -->
+| Public PR activity | Count |
+|:--|--:|
+| Pull requests involving me* | Updating… |
+| Pull requests opened by me | Updating… |
+| My pull requests merged | Updating… |
+| My pull requests currently open | Updating… |
 
-### Languages
+*“Involving me” follows GitHub's `involves:` search: PRs I authored, was assigned to, was mentioned in, or commented on. It is broader than PRs I created, but it does not mean I authored every PR in this count.*
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,javascript&theme=dark"/>
-</p>
+_Last refreshed automatically by GitHub Actions._
+<!-- PR-STATS:END -->
 
-### Backend & Database
+### Selected contributions
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql&theme=dark"/>
-</p>
+| Repository | Work | Pull request |
+|:--|:--|:--|
+| `agentrhq/webcmd` | Persist the selected Chrome profile in local setup configuration and expose it in setup status. | [#535](https://github.com/agentrhq/webcmd/pull/535) |
+| `charlie947/social-media-skills` | Add the caption-writer skill. | [#2](https://github.com/charlie947/social-media-skills/pull/2) |
 
-### Cloud & DevOps
+### Explore the full record
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,git&theme=dark"/>
-</p>
-
-### Development Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,github&theme=dark"/>
-</p>
+- [All PRs opened by me](https://github.com/pulls?q=is%3Apr+author%3AShree-Spirit)
+- [My merged PRs](https://github.com/pulls?q=is%3Apr+author%3AShree-Spirit+is%3Amerged)
+- [My open PRs](https://github.com/pulls?q=is%3Apr+author%3AShree-Spirit+is%3Aopen)
+- [PRs involving me — authored, assigned, mentioned, or commented](https://github.com/issues?q=is%3Apr+involves%3AShree-Spirit)
 
 ---
 
-<!-- =============== OPEN SOURCE =============== -->
+## Technologies
 
-## 🌍 Open Source Contributions
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20Source-Contributor-brightgreen?style=for-the-badge&logo=github"/>
-  <img src="https://img.shields.io/badge/Community-Driven-blue?style=for-the-badge"/>
-</p>
+| Languages | Backend & data | Tools & platforms |
+|:--:|:--:|:--:|
+| <img src="https://skillicons.dev/icons?i=java,python,javascript&theme=dark" alt="Java, Python, JavaScript"/> | <img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql&theme=dark" alt="FastAPI, PostgreSQL, MySQL"/> | <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,vscode&theme=dark" alt="AWS, Docker, Linux, Git, VS Code"/> |
 
-I enjoy contributing to open-source projects, collaborating with developers, fixing issues, and improving existing codebases.
-
-### 🚀 Featured Pull Requests
-
-| Project | Contribution |
-|---|---|
-| [agentrhq/webcmd](https://github.com/agentrhq/webcmd) | [PR #535](https://github.com/agentrhq/webcmd/pull/535) |
-| [charlie947/social-media-skills](https://github.com/charlie947/social-media-skills) | [PR #2](https://github.com/charlie947/social-media-skills/pull/2) |
-
-### 📌 Explore My Pull Requests
-
-<p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+author%3AShree-Spirit">
-    <img src="https://img.shields.io/badge/All%20My%20PRs-Explore-blue?style=for-the-badge&logo=github"/>
-  </a>
-
-  <a href="https://github.com/pulls?q=is%3Apr+author%3AShree-Spirit+is%3Amerged">
-    <img src="https://img.shields.io/badge/Merged%20PRs-View-success?style=for-the-badge&logo=github"/>
-  </a>
-
-  <a href="https://github.com/pulls?q=is%3Apr+author%3AShree-Spirit+is%3Aopen">
-    <img src="https://img.shields.io/badge/Open%20PRs-View-orange?style=for-the-badge&logo=github"/>
-  </a>
-
-  <a href="https://github.com/search?q=is%3Apr+involves%3AShree-Spirit&type=pullrequests">
-    <img src="https://img.shields.io/badge/PRs%20Involving%20Me-Explore-purple?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+</div>
 
 ---
 
-<!-- =============== GITHUB STATS =============== -->
+## GitHub activity
 
-## 📊 GitHub Statistics
+<div align="center">
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shree-Spirit&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Shree-Spirit&theme=tokyonight&hide_border=true"/>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shree-Spirit&show_icons=true&hide_border=true&theme=transparent&title_color=0F766E&icon_color=0F766E&text_color=64748B&rank_icon=github" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shree-Spirit&layout=compact&hide_border=true&theme=transparent&title_color=0F766E&text_color=64748B" alt="Most used languages"/>
 
-<p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shree-Spirit&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+<br/>
 
----
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shree-Spirit&bg_color=ffffff&color=334155&line=0F766E&point=0F766E&area=true&hide_border=true" alt="Contribution activity graph"/>
 
-<!-- =============== ACTIVITY GRAPH =============== -->
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shree-Spirit&theme=react-dark&hide_border=true&area=true"/>
-</p>
+</div>
 
 ---
 
-<!-- =============== TROPHIES =============== -->
+<div align="center">
 
-## 🏆 GitHub Achievements
+**Open to thoughtful collaboration and meaningful open-source work.**
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Shree-Spirit&theme=algolia&no-frame=true&no-bg=true&row=1&column=7"/>
-</p>
+*Build useful things. Make them better. Share what you learn.*
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:172B4D&height=70&section=footer" width="100%" alt="Footer"/>
 
-<!-- =============== SNAKE =============== -->
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
-</p>
-
----
-
-<!-- =============== QUOTE =============== -->
-
-## ✨ Developer Mindset
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-</p>
-
----
-
-## 🤝 Let's Build Something Together!
-
-<p align="center">
-  Open to learning, collaboration, and exciting open-source opportunities.
-</p>
-
-<p align="center">
-  <b>Code. Learn. Build. Contribute. Repeat. 🚀</b>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=120&section=footer"/>
+</div>
